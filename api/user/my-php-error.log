@@ -1,0 +1,14 @@
+[18-Aug-2025 20:27:52 Europe/Berlin] Notification Row: Array
+(
+    [id] => 17
+    [message] => The book 'Clean Code' is overdue since 2025-08-12. Please return it as soon as possible.
+    [created_at] => 2025-08-18 19:27:44
+)
+
+[21-Aug-2025 20:20:00 Europe/Berlin] Notification Row: Array
+(
+    [id] => 18
+    [message] => The book 'Clean Code' is overdue since 2025-08-12. Please return it as soon as possible.
+    [created_at] => 2025-08-21 19:19:54
+)
+
